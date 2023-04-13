@@ -1,1 +1,2 @@
-Welcome to the bingo wiki!
+Projects
+- Bingo.Core
