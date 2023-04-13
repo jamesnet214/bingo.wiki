@@ -1,2 +1,2 @@
 Projects
-- Bingo.Core
+- [Bingo.Core]
